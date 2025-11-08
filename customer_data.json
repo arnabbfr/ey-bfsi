@@ -1,0 +1,17 @@
+{
+  "101": {
+    "name": "Alice",
+    "annual_income": 60000,
+    "credit_score": 750
+  },
+  "102": {
+    "name": "Bob",
+    "annual_income": 45000,
+    "credit_score": 680
+  },
+  "103": {
+    "name": "Charlie",
+    "annual_income": 80000,
+    "credit_score": 800
+  }
+}
