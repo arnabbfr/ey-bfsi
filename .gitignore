@@ -1,0 +1,9 @@
+# Generated files
+*.pdf
+
+# Python cache
+__pycache__/
+
+# IDE and OS files
+.vscode/
+.DS_Store

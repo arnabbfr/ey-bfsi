@@ -1,10 +1,14 @@
 from fastapi import FastAPI, HTTPException
 import json
+from pathlib import Path
 
 app = FastAPI()
 
+# Build a path to the data file relative to this script's location
+DATA_FILE = Path(__file__).parent.parent / "data" / "customer_data.json"
+
 # Load synthetic customer data
-with open("customer_data.json", "r") as f:
+with open(DATA_FILE, "r") as f:
     customer_data = json.load(f)
 
 @app.get("/crm/{customer_id}")
